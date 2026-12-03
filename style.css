@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: #280137;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.topo {
+    min-height: 68px;
+    background: #050505;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 5%;
+    gap: 20px;
+}
+
+.logo {
+    display: inline-block;
+    color: #d7a5ff;
+    border: 2px solid #873cff;
+    border-radius: 12px;
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 11px;
+    line-height: 1.1;
+    font-weight: bold;
+    text-shadow: 0 0 9px #b45cff;
+    box-shadow: 0 0 10px #7627ff;
+}
+
+.topo nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(15px, 5vw, 65px);
+}
+
+.topo nav a, .footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.topo nav a:hover, .footer-links a:hover, .link-roxo:hover {
+    color: #d7a5ff;
+}
+
+.banner {
+    min-height: 280px;
+    margin: 18px 10px 30px;
+    padding: 35px 8%;
+    border: 2px solid #a45bff;
+    border-radius: 10px;
+    background:
+        radial-gradient(circle at 75% 50%, #7c2cff 0, transparent 27%),
+        radial-gradient(circle at 25% 50%, #27106e 0, transparent 35%),
+        linear-gradient(120deg, #08051b, #21105a 55%, #09051a);
+    box-shadow: 0 0 18px #a13cff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.banner-texto span, .subtitulo {
+    color: #d4a2ff;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.banner h1 {
+    font-size: clamp(32px, 6vw, 58px);
+    margin: 10px 0;
+    text-shadow: 0 0 15px #b35cff;
+}
+
+.banner p { color: #ddd; margin-bottom: 22px; }
+
+.banner-circulos {
+    color: #d7a5ff;
+    text-align: center;
+    font-size: 38px;
+    line-height: 1.8;
+    text-shadow: 0 0 15px #d7a5ff;
+}
+
+.botao {
+    display: inline-block;
+    border: 0;
+    border-radius: 25px;
+    padding: 11px 24px;
+    background: #fff;
+    color: #4d0bc9;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao:hover { background: #e7d2ff; }
+
+.secao, .chamada {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
+
+.titulo-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.titulo-secao h2, .chamada h2 {
+    font-size: 27px;
+    margin-top: 7px;
+}
+
+.link-roxo { color: #fff; text-decoration: none; font-size: 13px; }
+
+.grade-jogos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.card-jogo {
+    background: #222;
+    border: 1px solid #393044;
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+    box-shadow: 0 5px 15px #26006a55;
+}
+
+.capa-vazia {
+    min-height: 155px;
+    background: linear-gradient(145deg, #17102c, #30204d);
+    border: 2px dashed #a45bff;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cda6ff;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.card-jogo h3 { font-size: 16px; font-weight: normal; margin-bottom: 5px; }
+.card-jogo p { color: #ccc; font-size: 12px; }
+
+.chamada {
+    padding: 28px 32px;
+    border: 1px solid #a45bff;
+    border-radius: 12px;
+    background: #351080;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.chamada p:not(.subtitulo) { color: #ddd; margin-top: 9px; font-size: 14px; }
+
+footer {
+    min-height: 105px;
+    background: #050505;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    margin-top: 35px;
+}
+
+.footer-links { display: flex; flex-direction: column; gap: 9px; }
+.footer-links a { color: #ccc; font-size: 10px; font-weight: normal; }
+.logo-footer { font-size: 14px; padding: 11px; }
+.redes { display: flex; align-items: center; gap: 17px; }
+.redes a { color: white; font-size: 28px; font-weight: bold; text-decoration: none; }
+
+/* Página de catálogo */
+.pagina-titulo { text-align: center; padding: 35px 15px 20px; }
+.pagina-titulo h1 { font-size: clamp(26px, 4vw, 38px); margin: 8px 0; }
+.pagina-titulo > p:last-child { color: #e0d3f8; font-size: 14px; }
+
+.catalogo-layout {
+    max-width: 1100px;
+    margin: 10px auto 35px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+.grade-catalogo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.painel-generos {
+    background: #1d1233;
+    border: 1px solid #a45bff;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.painel-generos h2 { font-size: 19px; }
+.painel-generos p { color: #cfc3e2; font-size: 12px; line-height: 1.5; margin-bottom: 5px; }
+.painel-generos a {
+    color: white;
+    background: #30204a;
+    border: 1px solid #7444a9;
+    border-radius: 20px;
+    padding: 9px 12px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 13px;
+}
+.painel-generos a:hover { background: #6730bd; }
+
+/* Página sobre e contato */
+.contato-layout {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+.formulario {
+    background: #171020;
+    border: 1px solid #a45bff;
+    border-radius: 13px;
+    padding: 25px;
+    box-shadow: 0 0 18px #26006a77;
+}
+.formulario h1 { font-size: 26px; margin: 8px 0 18px; }
+.formulario form { display: flex; flex-direction: column; gap: 9px; }
+.formulario label { font-size: 12px; color: #e4d8f4; }
+.formulario input, .formulario textarea {
+    width: 100%;
+    border: 1px solid #8152bd;
+    border-radius: 20px;
+    background: #fff;
+    color: #222;
+    padding: 11px 14px;
+    font: inherit;
+    font-size: 13px;
+    outline: none;
+}
+.formulario textarea { border-radius: 12px; resize: vertical; }
+.formulario input:focus, .formulario textarea:focus { border-color: #c38bff; box-shadow: 0 0 0 2px #9a4dff55; }
+.formulario button { margin-top: 7px; }
+.aviso-form { color: #a99bb8; font-size: 10px; margin-top: 12px; line-height: 1.4; }
+.sobre { text-align: center; padding: 15px 10px; }
+.selo-logo {
+    width: 105px;
+    height: 105px;
+    border: 2px solid #bd82ff;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 20px;
+    color: #e5caff;
+    font-size: 35px;
+    font-weight: bold;
+    box-shadow: 0 0 20px #b35cff;
+    text-shadow: 0 0 12px #b35cff;
+}
+.sobre h2 { font-size: 29px; margin: 8px 0 17px; }
+.sobre p:not(.subtitulo) { color: #e4d8f4; font-size: 13px; line-height: 1.8; margin-bottom: 13px; }
+.botao-contorno { margin-top: 8px; border: 1px solid #fff; background: transparent; color: #fff; }
+
+@media (max-width: 700px) {
+    .topo { flex-direction: column; padding: 13px; }
+    .topo nav { justify-content: center; flex-wrap: wrap; gap: 12px 20px; }
+    .topo nav a { font-size: 11px; }
+    .banner { min-height: 220px; padding: 25px 7%; }
+    .banner-circulos { font-size: 25px; }
+    .grade-jogos { gap: 13px; }
+    .capa-vazia { min-height: 115px; }
+    .card-jogo { padding: 9px; }
+    .card-jogo h3 { font-size: 13px; }
+    .chamada { flex-direction: column; align-items: flex-start; }
+    .catalogo-layout, .contato-layout { grid-template-columns: 1fr; }
+    .grade-catalogo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .painel-generos { order: -1; }
+}
+
+@media (max-width: 420px) {
+    .grade-jogos, .grade-catalogo { grid-template-columns: 1fr 1fr; }
+    .titulo-secao { align-items: flex-start; flex-direction: column; }
+    footer { padding: 15px; }
+    .redes { gap: 10px; }
+    .redes a { font-size: 23px; }
+}
+
+.selo-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.selo-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
